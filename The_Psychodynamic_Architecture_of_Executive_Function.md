@@ -5,7 +5,7 @@
 - **White Paper Series: Advanced Cognitive Frameworks for Industry**  
 - **Date:** October 2023  
 - **Focus:** Human Capital, Executive Leadership, Organizational Psychology  
-- **Author:** F. Dion, Ph.D. (ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897))
+- **Author:** Dion Fryson, Ph.D. (ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897))
 
 ---
 ## Executive Summary
@@ -109,4 +109,4 @@ The **[Psychodynamic Dimensions Framework](https://doi.org/10.5281/zenodo.183983
 ---
 
 **Formal TUOS Press Citation:**
-F. Dion, Ph.D. (2023). *The Psychodynamic Architecture of Executive Function: Unlocking the Primary Modality for Organizational Leadership and Cognitive Agility*. TUOS Press. https://doi.org/10.5281/zenodo.18398452
+Dion Fryson, Ph.D. (2023). *The Psychodynamic Architecture of Executive Function: Unlocking the Primary Modality for Organizational Leadership and Cognitive Agility*. TUOS Press. https://doi.org/10.5281/zenodo.18398452
